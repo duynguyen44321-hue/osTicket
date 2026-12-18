@@ -1,0 +1,166 @@
+
+/* =====================================
+   OSTICKET - DARK MODE
+   ===================================== */
+
+/* Nút chuyển đổi giao diện */
+.theme-toggle {
+    display: inline-block;
+    padding: 7px 12px;
+    margin: 4px;
+    border: 1px solid #888;
+    border-radius: 7px;
+    background: #eeeeee;
+    color: #222222;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.theme-toggle:hover {
+    opacity: 0.8;
+    transform: translateY(-1px);
+}
+
+/* =====================================
+   DARK MODE - TOÀN BỘ TRANG
+   ===================================== */
+
+body.dark-mode {
+    background: #151a23 !important;
+    color: #e5e7eb !important;
+}
+
+body.dark-mode #container {
+    background: #151a23 !important;
+    color: #e5e7eb !important;
+}
+
+/* Header */
+body.dark-mode #header,
+body.dark-mode #header p,
+body.dark-mode #header .pull-right,
+body.dark-mode #header .pull-left {
+    background-color: #202938 !important;
+    color: #e5e7eb !important;
+}
+
+/* Nội dung chính */
+body.dark-mode #content,
+body.dark-mode #main,
+body.dark-mode .content,
+body.dark-mode .main-content,
+body.dark-mode #landing_page,
+body.dark-mode #pjax-container {
+    background-color: #151a23 !important;
+    color: #e5e7eb !important;
+}
+
+/* Thanh menu */
+body.dark-mode #nav,
+body.dark-mode #nav li,
+body.dark-mode #sub_nav,
+body.dark-mode #sub_nav ul {
+    background-color: #202938 !important;
+    color: #e5e7eb !important;
+}
+
+body.dark-mode #nav a,
+body.dark-mode #sub_nav a {
+    color: #e5e7eb !important;
+}
+
+/* Tiêu đề và văn bản */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode p,
+body.dark-mode label,
+body.dark-mode span,
+body.dark-mode td,
+body.dark-mode th,
+body.dark-mode div {
+    color: inherit;
+}
+
+/* Liên kết */
+body.dark-mode a {
+    color: #7db8ff !important;
+}
+
+/* Bảng */
+body.dark-mode table,
+body.dark-mode tr,
+body.dark-mode td,
+body.dark-mode th {
+    background-color: #202938 !important;
+    color: #e5e7eb !important;
+    border-color: #3c4658 !important;
+}
+
+/* Form và khung nhập liệu */
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+    background-color: #252f40 !important;
+    color: #ffffff !important;
+    border: 1px solid #526078 !important;
+}
+
+/* Nút */
+body.dark-mode button,
+body.dark-mode .button {
+    background-color: #34445c;
+    color: #ffffff;
+    border-color: #526078;
+}
+
+/* Các khung nội dung */
+body.dark-mode .sidebar,
+body.dark-mode .panel,
+body.dark-mode .section,
+body.dark-mode .thread-entry,
+body.dark-mode .ticket-info,
+body.dark-mode .well,
+body.dark-mode .form-header,
+body.dark-mode .form-body,
+body.dark-mode .tab_content {
+    background-color: #202938 !important;
+    color: #e5e7eb !important;
+    border-color: #3c4658 !important;
+}
+
+/* Thanh công cụ */
+body.dark-mode .secondary-nav,
+body.dark-mode .toolbar,
+body.dark-mode .search,
+body.dark-mode .sticky {
+    background-color: #202938 !important;
+    color: #e5e7eb !important;
+    border-color: #3c4658 !important;
+}
+
+/* Thông báo */
+body.dark-mode #msg_notice,
+body.dark-mode #msg_warning,
+body.dark-mode #msg_error,
+body.dark-mode .notice,
+body.dark-mode .info {
+    color: #ffffff !important;
+}
+
+/* Footer */
+body.dark-mode #footer,
+body.dark-mode .footer {
+    background-color: #202938 !important;
+    color: #e5e7eb !important;
+}
+
+/* Nút khi đang ở chế độ tối */
+body.dark-mode .theme-toggle {
+    background-color: #34445c !important;
+    color: #ffffff !important;
+    border-color: #718096 !important;
+}
